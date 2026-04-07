@@ -7,6 +7,13 @@ set -x
 # Clone project
 # [ ! -d "${HOME}/dominion-vite" ] && git clone git@github.com:nutthawit-l/dominion-vite.git "${HOME}/dominion-vite"
 
+# Install nvm
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash
+source ~/.bashrc
+
+# Install Nodejs
+nvm install v24.14.1
+
 # Install pnpm
 sudo npm install -g pnpm@latest-10
 
@@ -20,7 +27,7 @@ sudo npm install -g pnpm@latest-10
 # Install VSCode
 echo "code code/add-microsoft-repo boolean true" | sudo debconf-set-selections
 [ ! -f "${HOME}/code.deb" ] && curl -o code.deb https://vscode.download.prss.microsoft.com/dbazure/download/stable/e7fb5e96c0730b9deb70b33781f98e2f35975036/code_1.114.0-1775036290_amd64.deb
-sudo apt install ./code.deb
+sudo apt install -y ./code.deb
 
 # # Install Antigravity
 # sudo zypper --non-interactive addrepo --refresh --no-gpgcheck https://us-central1-yum.pkg.dev/projects/antigravity-auto-updater-dev/antigravity-rpm antigravity-rpm
