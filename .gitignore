@@ -1,0 +1,13 @@
+/.cache
+/.config
+/.local
+/.npm
+/.pki
+/.pnpm-store
+/.vscode
+.bash_history
+.bash_logout
+.bashrc
+.profile
+.sudo_as_admin_successful
+code.deb
