@@ -15,7 +15,7 @@ source ~/.bashrc
 nvm install v24.14.1
 
 # Install pnpm
-sudo npm install -g pnpm@latest-10
+npm install -g pnpm@latest-10
 
 # # Install Golang
 # [ ! -f "${HOME}/go.tar.gz" ] && curl -o "${HOME}/go.tar.gz" https://dl.google.com/go/go1.26.1.linux-amd64.tar.gz; sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf "${HOME}/go.tar.gz"
